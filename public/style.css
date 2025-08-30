@@ -1,0 +1,22 @@
+*{box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Arial,sans-serif}
+body{margin:0;background:#0f172a;color:#e2e8f0}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:#111827;border-bottom:1px solid #334155}
+h1{margin:0;font-size:22px}
+button{background:#1f2937;color:#e5e7eb;border:1px solid #334155;padding:8px 12px;border-radius:10px;cursor:pointer}
+button:hover{background:#374151}
+#metrics{display:flex;gap:10px;padding:12px 20px}
+.card{flex:1;padding:10px;border-radius:14px;text-align:center;font-weight:700}
+.green{background:#064e3b}
+.yellow{background:#92400e}
+.red{background:#7f1d1d}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;padding:0 20px 20px}
+.panel{background:#111827;border:1px solid #334155;border-radius:14px;padding:14px}
+table{width:100%;border-collapse:collapse}
+th,td{border-bottom:1px solid #334155;padding:8px;font-size:14px}
+.filters{display:flex;gap:10px;margin-bottom:8px}
+.login-card{max-width:360px;margin:10vh auto;background:#111827;border:1px solid #334155;border-radius:14px;padding:20px}
+label{display:block;margin:6px 0}
+input,select,textarea{width:100%;padding:8px;background:#0b1220;border:1px solid #334155;color:#e5e7eb;border-radius:8px}
+.status-badge{padding:2px 6px;border-radius:8px;border:1px solid #334155;font-size:12px}
+.badge-low{background:#065f46}.badge-medium{background:#92400e}.badge-high{background:#7f1d1d}.badge-aog{background:#7f1d1d;border:1px solid #ef4444}
+.action-btn{padding:4px 6px;margin-right:6px}
